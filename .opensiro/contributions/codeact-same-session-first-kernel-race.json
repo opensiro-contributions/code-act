@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "codeact-same-session-first-kernel-race",
+  "original_repository": "xingyaoww/code-act",
+  "legacy_sources": [
+    "https://github.com/opensiro/upstream-old/blob/5e641ec9401b40800080791b2e490491522b1734/data/assessment-candidate-batches/2026-11-09-22.json",
+    "https://github.com/opensiro/upstream-old/blob/5e641ec9401b40800080791b2e490491522b1734/pilots/codeact-s2/CONTRIBUTION_HANDOFF.md"
+  ],
+  "title": "Coalesce concurrent first requests for one kernel",
+  "work_state": "DELIVERED",
+  "next_action": "No further work while owner_control=PAUSE; third-party publication and maintenance remain separately gated",
+  "source_revision": "d607f56c9cfe9e8632ebaf65dcaf2b4b7fe1c6f8",
+  "native_evidence": [
+    "https://github.com/opensiro/upstream-old/blob/5e641ec9401b40800080791b2e490491522b1734/pilots/codeact-s2/native-fix.patch",
+    "https://github.com/opensiro/upstream-old/blob/5e641ec9401b40800080791b2e490491522b1734/pilots/codeact-s2/CONTRIBUTION_HANDOFF.md"
+  ],
+  "work_branches": [],
+  "external_prs": [
+    "https://github.com/xingyaoww/code-act/pull/26"
+  ],
+  "last_event_id": null
+}
